@@ -1,5 +1,3 @@
-# Home
-
 논리회로와 Verilog HDL을 공부하며 정리한 Wiki입니다.
 
 ## 📚 목차
