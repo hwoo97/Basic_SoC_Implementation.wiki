@@ -5,7 +5,7 @@ Welcome to the Basic_SoC_Implementation wiki!
 
 ## 📚 목차
 
-- [01. 디지털 시스템과 2진수](01-디지털 시스템과 2진수)
+- [01. 디지털 시스템과 2진수](01-디지털-시스템과-2진수)
 - [02. Boolean Algebra](02-Boolean-Algebra)
 - [03. Logic Gate](03-Logic-Gate)
 - [04. Combinational Circuit](04-Combinational-Circuit)
