@@ -7,7 +7,7 @@ Welcome to the Basic_SoC_Implementation wiki!
 
 - [01. 디지털 시스템과 2진수](01-디지털-시스템과-2진수)
 - [02. 부울 대수와 논리 게이트](02-부울-대수와-논리-게이트)
-- [03. Logic Gate](03-Logic-Gate)
+- [03. 게이트 레벨 최소화](03-게이트-레벨-최소화)
 - [04. Combinational Circuit](04-Combinational-Circuit)
 - [05. Sequential Circuit](05-Sequential-Circuit)
 - [06. Verilog HDL](06-Verilog-HDL)
