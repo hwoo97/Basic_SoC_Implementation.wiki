@@ -10,7 +10,7 @@ Welcome to the Basic_SoC_Implementation wiki!
 - [03. 게이트 레벨 최소화](03-게이트-레벨-최소화)
 - [04. 조합 논리](04-조합-논리)
 - [05. 동기식 순차 논리](05-동기식-순차-논리)
-- [06. Verilog HDL](06-Verilog-HDL)
+- [06. 레지스터와 카운터](06-레지스터와-카운터)
 - [07. FPGA](07-FPGA)
 - [08. Digital Clock Project](08-Digital-Clock-Project)
 - [09. References](09-References)
